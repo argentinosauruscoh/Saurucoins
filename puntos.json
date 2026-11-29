@@ -1,15 +1,21 @@
 {
-  "actualizado": "2026-11-29T22:41:27.194Z",
+  "actualizado": "2026-11-29T22:46:27.261Z",
   "usuarios": [
     {
       "rank": 1,
       "user": "popham_arg",
-      "points": 2408,
+      "points": 2409,
       "faccion": "cw",
       "profile_img": "https://yt4.ggpht.com/ytc/AIdro_l073YlqqwNThSKT2Ge1HLxlhT_Z5HhMnfoDfdJDkpZ2voqrpFZOIHNJfU_R2CijCfuPg=s64-c-k-c0x00ffffff-no-rj",
       "total_apuestas": 134,
       "total_ganadas": 0,
       "historial": [
+        {
+          "delta": 1,
+          "motivo": "mensaje",
+          "puntos": 2409,
+          "ts": 1795992176000
+        },
         {
           "delta": 1,
           "motivo": "mensaje",
@@ -39046,12 +39052,18 @@
     {
       "rank": 19,
       "user": "grangerefix",
-      "points": 314,
+      "points": 315,
       "faccion": null,
       "profile_img": "https://yt4.ggpht.com/ytc/AIdro_mW0HX8nY-Aegy1UXDgfTB3j4snP03S3Xy5MBGZkW1hUbbYoGKtw-0B2eroA56mHZ8mFQ=s64-c-k-c0x00ffffff-no-rj",
       "total_apuestas": 9,
       "total_ganadas": 0,
       "historial": [
+        {
+          "delta": 1,
+          "motivo": "mensaje",
+          "puntos": 315,
+          "ts": 1795992384000
+        },
         {
           "delta": 10,
           "motivo": "pasivo",
