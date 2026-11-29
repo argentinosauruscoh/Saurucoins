@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T22:51:27.177Z",
+  "actualizado": "2026-11-29T22:56:27.197Z",
   "usuarios": [
     {
       "rank": 1,
@@ -7401,12 +7401,18 @@
     {
       "rank": 2,
       "user": "batazuma",
-      "points": 2113,
+      "points": 2114,
       "faccion": "us",
       "profile_img": "https://yt4.ggpht.com/wWxwXA6XsKqd1V6l5yA6UEyudFNePzssE2nRRQpTwY50GAugzTmiKebSnIQ2sH_sdgg9Ch84tw=s64-c-k-c0x00ffffff-no-rj",
       "total_apuestas": 40,
       "total_ganadas": 0,
       "historial": [
+        {
+          "delta": 1,
+          "motivo": "mensaje",
+          "puntos": 2114,
+          "ts": 1795992706000
+        },
         {
           "delta": 10,
           "motivo": "pasivo",
