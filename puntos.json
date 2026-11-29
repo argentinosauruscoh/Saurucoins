@@ -1,15 +1,21 @@
 {
-  "actualizado": "2026-11-29T23:01:27.210Z",
+  "actualizado": "2026-11-29T23:06:27.226Z",
   "usuarios": [
     {
       "rank": 1,
       "user": "popham_arg",
-      "points": 2409,
+      "points": 2419,
       "faccion": "cw",
       "profile_img": "https://yt4.ggpht.com/ytc/AIdro_l073YlqqwNThSKT2Ge1HLxlhT_Z5HhMnfoDfdJDkpZ2voqrpFZOIHNJfU_R2CijCfuPg=s64-c-k-c0x00ffffff-no-rj",
       "total_apuestas": 134,
       "total_ganadas": 0,
       "historial": [
+        {
+          "delta": 10,
+          "motivo": "pasivo",
+          "puntos": 2419,
+          "ts": 1795993586000
+        },
         {
           "delta": 1,
           "motivo": "mensaje",
@@ -7401,12 +7407,18 @@
     {
       "rank": 2,
       "user": "batazuma",
-      "points": 2114,
+      "points": 2124,
       "faccion": "us",
       "profile_img": "https://yt4.ggpht.com/wWxwXA6XsKqd1V6l5yA6UEyudFNePzssE2nRRQpTwY50GAugzTmiKebSnIQ2sH_sdgg9Ch84tw=s64-c-k-c0x00ffffff-no-rj",
       "total_apuestas": 40,
       "total_ganadas": 0,
       "historial": [
+        {
+          "delta": 10,
+          "motivo": "pasivo",
+          "puntos": 2124,
+          "ts": 1795993586000
+        },
         {
           "delta": 1,
           "motivo": "mensaje",
@@ -39058,12 +39070,18 @@
     {
       "rank": 19,
       "user": "grangerefix",
-      "points": 315,
+      "points": 325,
       "faccion": null,
       "profile_img": "https://yt4.ggpht.com/ytc/AIdro_mW0HX8nY-Aegy1UXDgfTB3j4snP03S3Xy5MBGZkW1hUbbYoGKtw-0B2eroA56mHZ8mFQ=s64-c-k-c0x00ffffff-no-rj",
       "total_apuestas": 9,
       "total_ganadas": 0,
       "historial": [
+        {
+          "delta": 10,
+          "motivo": "pasivo",
+          "puntos": 325,
+          "ts": 1795993586000
+        },
         {
           "delta": 1,
           "motivo": "mensaje",
@@ -57228,6 +57246,29 @@
     },
     {
       "rank": 154,
+      "user": "livangonzalez17",
+      "points": 11,
+      "faccion": null,
+      "profile_img": "https://yt4.ggpht.com/ytc/AIdro_m1NQgLt9nb3kMDNyuc_3yMcbIZeTchCPYiiQdC6Ypf7w=s64-c-k-c0x00ffffff-no-rj",
+      "total_apuestas": 0,
+      "total_ganadas": 0,
+      "historial": [
+        {
+          "delta": 10,
+          "motivo": "pasivo",
+          "puntos": 11,
+          "ts": 1795993586000
+        },
+        {
+          "delta": 1,
+          "motivo": "mensaje",
+          "puntos": 1,
+          "ts": 1795993376000
+        }
+      ]
+    },
+    {
+      "rank": 155,
       "user": "sir_reyno",
       "points": 4,
       "faccion": null,
@@ -57262,7 +57303,7 @@
       ]
     },
     {
-      "rank": 155,
+      "rank": 156,
       "user": "stradexengine",
       "points": 2,
       "faccion": null,
@@ -57285,7 +57326,7 @@
       ]
     },
     {
-      "rank": 156,
+      "rank": 157,
       "user": "user-pe-hf",
       "points": 1,
       "faccion": null,
@@ -57302,7 +57343,7 @@
       ]
     },
     {
-      "rank": 157,
+      "rank": 158,
       "user": "janosrock",
       "points": 1,
       "faccion": null,
