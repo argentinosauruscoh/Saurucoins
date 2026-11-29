@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T21:46:27.172Z",
+  "actualizado": "2026-11-29T21:51:27.114Z",
   "usuarios": [
     {
       "rank": 1,
@@ -39495,12 +39495,18 @@
     {
       "rank": 20,
       "user": "grangerefix",
-      "points": 301,
+      "points": 302,
       "faccion": null,
       "profile_img": "https://yt4.ggpht.com/ytc/AIdro_mW0HX8nY-Aegy1UXDgfTB3j4snP03S3Xy5MBGZkW1hUbbYoGKtw-0B2eroA56mHZ8mFQ=s64-c-k-c0x00ffffff-no-rj",
       "total_apuestas": 9,
       "total_ganadas": 0,
       "historial": [
+        {
+          "delta": 1,
+          "motivo": "mensaje",
+          "puntos": 302,
+          "ts": 1795989016000
+        },
         {
           "delta": 1,
           "motivo": "mensaje",
